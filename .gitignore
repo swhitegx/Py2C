@@ -1,0 +1,122 @@
+# C++编译产物
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# 可执行文件
+python_to_cpp_compiler
+python_to_cpp_compiler.exe
+
+# CMake构建文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+Makefile2
+CMakeScripts/
+Testing/
+CMakeLists.txt.user
+cmake_install.cmake
+
+# 构建目录
+build/
+bin/
+lib/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# 生成的C++文件
+*.cpp
+*.h
+*.hpp
+!runtime/*.cpp
+!runtime/*.h
+!lexer/*.cpp
+!lexer/*.h
+!parser/*.cpp
+!parser/*.h
+!semantic_analyzer/*.cpp
+!semantic_analyzer/*.h
+!code_generator/*.cpp
+!code_generator/*.h
+!main.cpp
+
+# IDE和编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+*.bak
+*.backup
+
+# 测试输出文件
+*.out
+*.err
+
+# 依赖文件
+*.d
+*.depend
+
+# 预编译头文件
+*.gch
+*.pch
+
+# 调试文件
+*.pdb
+*.ilk
+*.exp
+
+# 覆盖率文件
+*.gcno
+*.gcda
+*.gcov
+
+# 性能分析文件
+*.prof
+
+# 内存检查文件
+*.memcheck
+
+# 包管理器文件
+conan/
+vcpkg_installed/
+
+# 系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 日志文件
+*.log
+logs/
+
+# 备份文件
+*.orig
+*.rej
+
+# 用户特定文件
+*.user
+*.suo
+*.userprefs 
