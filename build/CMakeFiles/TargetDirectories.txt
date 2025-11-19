@@ -1,0 +1,5 @@
+/home/ubuntu/python_to_cpp_compiler/build/CMakeFiles/python_runtime.dir
+/home/ubuntu/python_to_cpp_compiler/build/CMakeFiles/compiler.dir
+/home/ubuntu/python_to_cpp_compiler/build/CMakeFiles/test_py_output.dir
+/home/ubuntu/python_to_cpp_compiler/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/python_to_cpp_compiler/build/CMakeFiles/rebuild_cache.dir
